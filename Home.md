@@ -8,8 +8,9 @@ FortiSOAR integration library is an ever-evolving, comprehensive suite of out-of
 Product Visibility  
 Marketing opportunity 
 
-## Overall Process  
-The below process assumes the partner to be a Fortinet Alliance Partner, hence please ensure you are signed up as one. More details are available here.  
+## Overall Process
+
+The below process assumes the partner to be a Fortinet Alliance Partner, hence please ensure you are signed up as one. More details are available [here](https://www.fortinet.com/partners/partnerships/alliance-partners).  
 
 * Partner shares intent with FortiSOAR team to prepare and submit an integration 
 An email sharing details about the integration can be sent to fsr-integrations@fortinet.com. The email should help us understand the following:  
